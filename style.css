@@ -1,0 +1,81 @@
+:root {
+    --accent: #d4af37;
+    --bg-pure: #000000;
+    --text-mid: rgba(255, 255, 255, 0.4);
+    --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; cursor: none; }
+body { background: var(--bg-pure); color: #fff; font-family: 'Inter', sans-serif; overflow-x: hidden; }
+
+/* --- BACKGROUND MASTER SYSTEM --- */
+#bg-master { position: fixed; inset: 0; z-index: -5; background: #000; }
+.nebula-glow {
+    position: absolute; width: 60vw; height: 60vw;
+    background: radial-gradient(circle, rgba(212, 175, 55, 0.05) 0%, transparent 70%);
+    top: 50%; left: 50%; transform: translate(-50%, -50%); filter: blur(100px);
+}
+.scanlines {
+    position: absolute; inset: 0;
+    background: linear-gradient(to bottom, transparent 50%, rgba(255, 255, 255, 0.02) 50%);
+    background-size: 100% 4px; pointer-events: none;
+}
+.circle {
+    position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+    border: 1px solid rgba(212, 175, 55, 0.1); border-radius: 50%;
+}
+.c-1 { width: 40vw; height: 40vw; border-style: dashed; }
+.c-2 { width: 70vw; height: 70vw; opacity: 0.3; }
+#particle-canvas { position: absolute; inset: 0; }
+
+/* --- HERO STICKY DESIGN --- */
+.hero-wrapper { height: 200vh; position: relative; }
+.hero-sticky {
+    position: sticky; top: 0; height: 100vh;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center;
+}
+.main-title-box { margin: 20px 0; }
+.m-title {
+    font-family: 'Syncopate', sans-serif;
+    font-size: clamp(3rem, 10vw, 8.5rem);
+    line-height: 0.85; letter-spacing: -4px;
+    text-transform: uppercase; transform: translateY(120%);
+}
+.outline { color: transparent; -webkit-text-stroke: 1px rgba(255,255,255,0.2); }
+.label { font-size: 10px; letter-spacing: 8px; color: var(--accent); }
+.hero-sub { color: var(--text-mid); max-width: 500px; margin-top: 30px; font-weight: 300; }
+.scroll-tag { position: absolute; bottom: 50px; font-size: 9px; letter-spacing: 5px; opacity: 0.3; }
+
+/* --- CONTENT CONTAINERS --- */
+.car-panel { height: 100vh; position: relative; display: flex; align-items: center; justify-content: center; }
+.car-container {
+    display: flex; align-items: center; gap: 100px; width: 100%; max-width: 1300px; padding: 0 60px;
+}
+.car-container.reverse { flex-direction: row-reverse; }
+
+.car-image { flex: 1.2; aspect-ratio: 16/9; overflow: hidden; border-radius: 2px; }
+.img-inner { width: 100%; height: 100%; background-size: cover; background-position: center; filter: brightness(0.7); transition: 1.5s var(--ease-out); }
+.car-image:hover .img-inner { transform: scale(1.08) rotate(1deg); }
+
+.car-info { flex: 0.8; }
+.id-tag { font-size: 10px; color: var(--accent); letter-spacing: 4px; display: block; margin-bottom: 10px; }
+.car-title { font-family: 'Syncopate', sans-serif; font-size: clamp(2rem, 4vw, 3.5rem); line-height: 1.1; margin-bottom: 20px; }
+.btn-ghost {
+    margin-top: 30px; padding: 18px 45px; background: transparent; border: 1px solid rgba(255,255,255,0.1);
+    color: #fff; font-family: 'Syncopate', sans-serif; font-size: 9px; transition: 0.4s;
+}
+.btn-ghost:hover { background: #fff; color: #000; border-color: #fff; letter-spacing: 2px; }
+
+/* --- UI ELEMENTS --- */
+#custom-cursor { position: fixed; width: 10px; height: 10px; background: var(--accent); border-radius: 50%; z-index: 9999; mix-blend-mode: difference; }
+#scroll-progress { position: fixed; top: 0; left: 0; height: 3px; background: var(--accent); z-index: 1001; }
+.navbar { position: fixed; top: 0; width: 100%; padding: 40px 60px; display: flex; justify-content: space-between; z-index: 1000; }
+.logo { font-family: 'Syncopate', sans-serif; font-size: 18px; letter-spacing: 3px; }
+.nav-links { display: flex; list-style: none; gap: 40px; }
+.nav-links a { text-decoration: none; color: #fff; font-size: 10px; opacity: 0.4; transition: 0.3s; }
+.nav-links a:hover { opacity: 1; color: var(--accent); }
+.parallax-watermark { position: absolute; font-family: 'Syncopate', sans-serif; font-size: 18vw; font-weight: 900; color: rgba(255,255,255,0.015); z-index: -1; pointer-events: none; }
+
+#intro-overlay { position: fixed; inset: 0; background: #000; display: flex; align-items: center; justify-content: center; z-index: 10000; }
+.intro-title-reveal { font-family: 'Syncopate', sans-serif; font-size: clamp(2rem, 8vw, 4rem); transform: translateY(110%); }

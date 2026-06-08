@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXOTIC | Obsidian Ghost Edition</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="intro-overlay">
+        <div class="intro-mask">
+            <span class="intro-title-reveal">EXOTIC</span>
+        </div>
+    </div>
+
+    <div id="bg-master">
+        <div class="nebula-glow"></div>
+        <div class="scanlines"></div>
+        <div class="neural-circles">
+            <div class="circle c-1"></div>
+            <div class="circle c-2"></div>
+        </div>
+        <canvas id="particle-canvas"></canvas>
+    </div>
+
+    <div id="custom-cursor"></div>
+    <div id="scroll-progress"></div>
+    
+    <nav class="navbar">
+        <div class="logo">EXOTIC<span class="dot">.</span></div>
+        <ul class="nav-links">
+            <li><a href="#">HERITAGE</a></li>
+            <li><a href="#">MODELS</a></li>
+            <li><a href="#">CONTACT</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-content">
+        <section class="hero-wrapper">
+            <div class="hero-sticky">
+                <span class="label">NEURAL PERFORMANCE ENGINE</span>
+                <div class="main-title-box">
+                    <h1 class="m-title">UNRIVALED</h1>
+                    <h1 class="m-title outline">POWER</h1>
+                </div>
+                <p class="hero-sub">Integrasi sempurna antara seni desain dan kecerdasan artifisial.</p>
+                <div class="scroll-tag">SCROLL TO DISCOVER</div>
+            </div>
+        </section>
+
+        <section class="car-panel">
+            <div class="car-container">
+                <div class="car-image">
+                    <div class="img-inner" style="background-image: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=2000');"></div>
+                </div>
+                <div class="car-info">
+                    <span class="id-tag">REF: 911-GT3</span>
+                    <h2 class="car-title">ABSOLUTE<br>PRECISION</h2>
+                    <p>Filosofi desain yang mengutamakan fungsi di atas segalanya.</p>
+                    <button class="btn-ghost">INITIALIZE</button>
+                </div>
+            </div>
+            <div class="parallax-watermark">PORSCHE</div>
+        </section>
+
+        <section class="car-panel">
+            <div class="car-container reverse">
+                <div class="car-info">
+                    <span class="id-tag">REF: F8-TRIBUTO</span>
+                    <h2 class="car-title">KINETIC<br>ENERGY</h2>
+                    <p>Harmoni raungan mesin V8 dengan aerodinamika masa depan.</p>
+                    <button class="btn-ghost">INITIALIZE</button>
+                </div>
+                <div class="car-image">
+                    <div class="img-inner" style="background-image: url('Gemini_Generated_Image_f01t14f01t14f01t.png');"></div>
+                </div>
+            </div>
+            <div class="parallax-watermark">FERRARI</div>
+        </section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/split-type"></script>
+    <script src="script.js"></script>
+</body>
+</html>
